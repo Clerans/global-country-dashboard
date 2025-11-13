@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Global Country Insights Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Global Country Insights Dashboard</h1>
+
+        <div class="search-bar">
+            <input type="text" id="countryInput" placeholder="Enter country name..." />
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="choices" class="choices" aria-live="polite"></div>
+
+        <div id="error" class="error-message" aria-live="assertive"></div>
+
+        <div id="loading" class="loading-spinner"></div>
+
+        <div id="dashboard" class="dashboard">
+            <div id="countryInfo" class="card"></div>
+            <div id="weatherInfo" class="card"></div>
+            <div id="covidInfo" class="card">
+                <canvas id="covidChart" aria-label="COVID chart" role="img"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
